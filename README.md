@@ -1,5 +1,7 @@
 # okDriver DVR
 
+**Live demo:** https://okdriver-dvr.vercel.app
+
 A browser-based dashcam DVR playback viewer built with Next.js. Plays back synchronized dual-camera footage (front + rear) from a recorded driving session, with a professional video editor interface for reviewing incidents.
 
 ## Features
